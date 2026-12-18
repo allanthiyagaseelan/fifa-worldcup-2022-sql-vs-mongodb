@@ -1,0 +1,7 @@
+[
+  { "$unwind": "$players" },
+  { "$match": { "players.no_Red_cards": { "$gt": 0 } } },
+  { "$project": { "_id": 0, "player": "$players.Name", "country": "$Cname",
+                  "red_cards": "$players.no_Red_cards" } },
+  { "$sort": { "country": 1, "player": 1 } }
+]

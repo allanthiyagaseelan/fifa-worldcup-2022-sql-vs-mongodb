@@ -1,0 +1,62 @@
+{
+  "question": 7,
+  "text": "List each stadium and the number of matches hosted there.",
+  "collection": "stadiums",
+  "note": "",
+  "row_count": 8,
+  "expected_rows": 8,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q7. Matches hosted per stadium.\n-- LEFT JOIN from stadiums so a venue that hosted nothing would still appear, with a count of 0.\nSELECT s.venue AS stadium,\n       COUNT(m.match_id) AS matches_hosted\nFROM stadiums s\nLEFT JOIN matches m ON m.venue = s.venue\nGROUP BY s.venue\nORDER BY matches_hosted DESC, stadium;",
+  "mongo_pipeline": [
+    {
+      "$project": {
+        "_id": 0,
+        "stadium": "$Stadium",
+        "matches_hosted": {
+          "$size": "$matches"
+        }
+      }
+    },
+    {
+      "$sort": {
+        "matches_hosted": -1,
+        "stadium": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "stadium": "Lusail Stadium",
+      "matches_hosted": 10
+    },
+    {
+      "stadium": "Al Bayt Stadium",
+      "matches_hosted": 9
+    },
+    {
+      "stadium": "Al Thumama Stadium",
+      "matches_hosted": 8
+    },
+    {
+      "stadium": "Education City Stadium",
+      "matches_hosted": 8
+    },
+    {
+      "stadium": "Khalifa International Stadium",
+      "matches_hosted": 8
+    },
+    {
+      "stadium": "Ahmad Bin Ali Stadium",
+      "matches_hosted": 7
+    },
+    {
+      "stadium": "Al Janoub Stadium",
+      "matches_hosted": 7
+    },
+    {
+      "stadium": "Stadium 974",
+      "matches_hosted": 7
+    }
+  ]
+}

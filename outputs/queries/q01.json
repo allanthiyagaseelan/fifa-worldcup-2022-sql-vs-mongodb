@@ -1,0 +1,57 @@
+{
+  "question": 1,
+  "text": "Retrieve the list of countries that have won at least one World Cup.",
+  "collection": "countries",
+  "note": "",
+  "row_count": 8,
+  "expected_rows": 8,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q1. Countries that have won at least one World Cup.\n-- The winners table is one row per tournament, so DISTINCT collapses repeat champions.\nSELECT DISTINCT winner_country AS country\nFROM winners\nORDER BY country;",
+  "mongo_pipeline": [
+    {
+      "$match": {
+        "win_history.0": {
+          "$exists": true
+        }
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "country": "$Cname"
+      }
+    },
+    {
+      "$sort": {
+        "country": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "country": "Argentina"
+    },
+    {
+      "country": "Brazil"
+    },
+    {
+      "country": "England"
+    },
+    {
+      "country": "France"
+    },
+    {
+      "country": "Germany"
+    },
+    {
+      "country": "Italy"
+    },
+    {
+      "country": "Spain"
+    },
+    {
+      "country": "Uruguay"
+    }
+  ]
+}

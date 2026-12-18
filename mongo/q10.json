@@ -1,0 +1,8 @@
+[
+  { "$unwind": "$matches" },
+  { "$unwind": "$matches.Match.Teams" },
+  { "$group": { "_id": "$matches.Match.Teams.Country",
+                "total_goals": { "$sum": "$matches.Match.Teams.Goals" } } },
+  { "$project": { "_id": 0, "country": "$_id", "total_goals": 1 } },
+  { "$sort": { "total_goals": -1, "country": 1 } }
+]

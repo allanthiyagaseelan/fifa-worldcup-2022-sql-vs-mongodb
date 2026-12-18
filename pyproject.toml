@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fifa-wc2022"
+version = "1.0.0"
+description = "FIFA World Cup 2022 answered twice: a relational schema and MongoDB documents, cross-checked"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Allan Thiyagaseelan" }]
+dependencies = [
+    "pandas>=2.0",
+    "pymongo>=4.6",
+    "mongomock>=4.1",
+]
+
+[project.optional-dependencies]
+servers = ["SQLAlchemy>=2.0", "PyMySQL>=1.1"]
+dev = ["pytest>=8.0", "pytest-cov>=4.1", "ruff>=0.4", "pre-commit>=3.6"]
+
+[project.scripts]
+fifa = "fifa_wc2022.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

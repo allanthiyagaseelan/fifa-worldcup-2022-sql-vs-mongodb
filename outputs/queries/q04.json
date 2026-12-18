@@ -1,0 +1,197 @@
+{
+  "question": 4,
+  "text": "List the captains along with their country's population.",
+  "collection": "countries",
+  "note": "",
+  "row_count": 32,
+  "expected_rows": 32,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q4. Captains with the population of the country they captain.\nSELECT c.captain, c.country, p.population\nFROM captains c\nJOIN population p ON p.country = c.country\nORDER BY p.population DESC, c.country;",
+  "mongo_pipeline": [
+    {
+      "$unwind": "$players"
+    },
+    {
+      "$match": {
+        "players.is_Captain": true
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "captain": "$players.Name",
+        "country": "$Cname",
+        "population": "$Population"
+      }
+    },
+    {
+      "$sort": {
+        "population": -1,
+        "country": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "captain": "Tyler Adams",
+      "country": "United States",
+      "population": 333287557
+    },
+    {
+      "captain": "Thiago Silva",
+      "country": "Brazil",
+      "population": 215313498
+    },
+    {
+      "captain": "Guillermo Ochoa",
+      "country": "Mexico",
+      "population": 128455567
+    },
+    {
+      "captain": "Maya Yoshida",
+      "country": "Japan",
+      "population": 125124989
+    },
+    {
+      "captain": "Ehsan Hajsafi",
+      "country": "Iran",
+      "population": 86022837
+    },
+    {
+      "captain": "Manuel Neuer",
+      "country": "Germany",
+      "population": 83797985
+    },
+    {
+      "captain": "Hugo Lloris",
+      "country": "France",
+      "population": 65273511
+    },
+    {
+      "captain": "Harry Kane",
+      "country": "England",
+      "population": 56286961
+    },
+    {
+      "captain": "Son Heung-min",
+      "country": "South Korea",
+      "population": 51780579
+    },
+    {
+      "captain": "Sergio Busquets",
+      "country": "Spain",
+      "population": 47558630
+    },
+    {
+      "captain": "Lionel Messi",
+      "country": "Argentina",
+      "population": 45510318
+    },
+    {
+      "captain": "Milan Borjan",
+      "country": "Canada",
+      "population": 38454327
+    },
+    {
+      "captain": "Robert Lewandowski",
+      "country": "Poland",
+      "population": 37654247
+    },
+    {
+      "captain": "Romain Saïss",
+      "country": "Morocco",
+      "population": 37457971
+    },
+    {
+      "captain": "Salem Al-Dawsari",
+      "country": "Saudi Arabia",
+      "population": 36408820
+    },
+    {
+      "captain": "André Ayew",
+      "country": "Ghana",
+      "population": 33475870
+    },
+    {
+      "captain": "Eric Maxim Choupo-Moting",
+      "country": "Cameroon",
+      "population": 27914536
+    },
+    {
+      "captain": "Mathew Ryan",
+      "country": "Australia",
+      "population": 26068000
+    },
+    {
+      "captain": "Enner Valencia",
+      "country": "Ecuador",
+      "population": 18001000
+    },
+    {
+      "captain": "Virgil van Dijk",
+      "country": "Netherlands",
+      "population": 17590672
+    },
+    {
+      "captain": "Kalidou Koulibaly",
+      "country": "Senegal",
+      "population": 17316449
+    },
+    {
+      "captain": "Youssef Msakni",
+      "country": "Tunisia",
+      "population": 12046656
+    },
+    {
+      "captain": "Eden Hazard",
+      "country": "Belgium",
+      "population": 11686140
+    },
+    {
+      "captain": "Cristiano Ronaldo",
+      "country": "Portugal",
+      "population": 10331000
+    },
+    {
+      "captain": "Granit Xhaka",
+      "country": "Switzerland",
+      "population": 8740472
+    },
+    {
+      "captain": "Dušan Tadić",
+      "country": "Serbia",
+      "population": 6736216
+    },
+    {
+      "captain": "Simon Kjær",
+      "country": "Denmark",
+      "population": 5882261
+    },
+    {
+      "captain": "Keylor Navas",
+      "country": "Costa Rica",
+      "population": 5212173
+    },
+    {
+      "captain": "Luka Modrić",
+      "country": "Croatia",
+      "population": 4036355
+    },
+    {
+      "captain": "Diego Godín",
+      "country": "Uruguay",
+      "population": 3423108
+    },
+    {
+      "captain": "Gareth Bale",
+      "country": "Wales",
+      "population": 3136000
+    },
+    {
+      "captain": "Hassan Al-Haydos",
+      "country": "Qatar",
+      "population": 2716391
+    }
+  ]
+}

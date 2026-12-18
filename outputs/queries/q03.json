@@ -1,0 +1,196 @@
+{
+  "question": 3,
+  "text": "List the players (First name, Last name, Country) who are captains of their national teams.",
+  "collection": "countries",
+  "note": "One captain per country: a few teams were led by different players across matches, so the captain of the country's first match is used.",
+  "row_count": 32,
+  "expected_rows": 32,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q3. Captains of the 2022 national teams.\n-- Captains appear in the match rows as home_captain / away_captain, so the cleaning step\n-- pivots them into one row per country (see clean.py::_captains).\nSELECT first_name, last_name, country\nFROM captains\nORDER BY country;",
+  "mongo_pipeline": [
+    {
+      "$unwind": "$players"
+    },
+    {
+      "$match": {
+        "players.is_Captain": true
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "first_name": "$players.Fname",
+        "last_name": "$players.Lname",
+        "country": "$Cname"
+      }
+    },
+    {
+      "$sort": {
+        "country": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "first_name": "Lionel",
+      "last_name": "Messi",
+      "country": "Argentina"
+    },
+    {
+      "first_name": "Mathew",
+      "last_name": "Ryan",
+      "country": "Australia"
+    },
+    {
+      "first_name": "Eden",
+      "last_name": "Hazard",
+      "country": "Belgium"
+    },
+    {
+      "first_name": "Thiago",
+      "last_name": "Silva",
+      "country": "Brazil"
+    },
+    {
+      "first_name": "Eric Maxim",
+      "last_name": "Choupo-Moting",
+      "country": "Cameroon"
+    },
+    {
+      "first_name": "Milan",
+      "last_name": "Borjan",
+      "country": "Canada"
+    },
+    {
+      "first_name": "Keylor",
+      "last_name": "Navas",
+      "country": "Costa Rica"
+    },
+    {
+      "first_name": "Luka",
+      "last_name": "Modrić",
+      "country": "Croatia"
+    },
+    {
+      "first_name": "Simon",
+      "last_name": "Kjær",
+      "country": "Denmark"
+    },
+    {
+      "first_name": "Enner",
+      "last_name": "Valencia",
+      "country": "Ecuador"
+    },
+    {
+      "first_name": "Harry",
+      "last_name": "Kane",
+      "country": "England"
+    },
+    {
+      "first_name": "Hugo",
+      "last_name": "Lloris",
+      "country": "France"
+    },
+    {
+      "first_name": "Manuel",
+      "last_name": "Neuer",
+      "country": "Germany"
+    },
+    {
+      "first_name": "André",
+      "last_name": "Ayew",
+      "country": "Ghana"
+    },
+    {
+      "first_name": "Ehsan",
+      "last_name": "Hajsafi",
+      "country": "Iran"
+    },
+    {
+      "first_name": "Maya",
+      "last_name": "Yoshida",
+      "country": "Japan"
+    },
+    {
+      "first_name": "Guillermo",
+      "last_name": "Ochoa",
+      "country": "Mexico"
+    },
+    {
+      "first_name": "Romain",
+      "last_name": "Saïss",
+      "country": "Morocco"
+    },
+    {
+      "first_name": "Virgil van",
+      "last_name": "Dijk",
+      "country": "Netherlands"
+    },
+    {
+      "first_name": "Robert",
+      "last_name": "Lewandowski",
+      "country": "Poland"
+    },
+    {
+      "first_name": "Cristiano",
+      "last_name": "Ronaldo",
+      "country": "Portugal"
+    },
+    {
+      "first_name": "Hassan",
+      "last_name": "Al-Haydos",
+      "country": "Qatar"
+    },
+    {
+      "first_name": "Salem",
+      "last_name": "Al-Dawsari",
+      "country": "Saudi Arabia"
+    },
+    {
+      "first_name": "Kalidou",
+      "last_name": "Koulibaly",
+      "country": "Senegal"
+    },
+    {
+      "first_name": "Dušan",
+      "last_name": "Tadić",
+      "country": "Serbia"
+    },
+    {
+      "first_name": "Son",
+      "last_name": "Heung-min",
+      "country": "South Korea"
+    },
+    {
+      "first_name": "Sergio",
+      "last_name": "Busquets",
+      "country": "Spain"
+    },
+    {
+      "first_name": "Granit",
+      "last_name": "Xhaka",
+      "country": "Switzerland"
+    },
+    {
+      "first_name": "Youssef",
+      "last_name": "Msakni",
+      "country": "Tunisia"
+    },
+    {
+      "first_name": "Tyler",
+      "last_name": "Adams",
+      "country": "United States"
+    },
+    {
+      "first_name": "Diego",
+      "last_name": "Godín",
+      "country": "Uruguay"
+    },
+    {
+      "first_name": "Gareth",
+      "last_name": "Bale",
+      "country": "Wales"
+    }
+  ]
+}

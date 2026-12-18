@@ -1,0 +1,99 @@
+{
+  "question": 6,
+  "text": "Retrieve the list of matches where a team scored 4 or more goals, showing the stadium and host city.",
+  "collection": "stadiums",
+  "note": "7 rows, not 6: one match is played at a venue the raw match file calls 'Lusail Iconic Stadium' and the stadium file calls 'Lusail Stadium'. Unnormalised, the join drops it.",
+  "row_count": 7,
+  "expected_rows": 7,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q6. Matches where either side scored 4 or more, with stadium and host city.\n-- The join only works because venue names were normalised in cleaning: the match file writes\n-- \"Lusail Iconic Stadium\" where the stadium file writes \"Lusail Stadium\".\nSELECT m.home_team AS team1,\n       m.away_team AS team2,\n       m.score,\n       m.venue AS stadium,\n       s.host_city\nFROM matches m\nJOIN stadiums s ON s.venue = m.venue\nWHERE m.home_goals >= 4 OR m.away_goals >= 4\nORDER BY stadium, team1;",
+  "mongo_pipeline": [
+    {
+      "$unwind": "$matches"
+    },
+    {
+      "$match": {
+        "$or": [
+          {
+            "matches.Match.Team1Score": {
+              "$gte": 4
+            }
+          },
+          {
+            "matches.Match.Team2Score": {
+              "$gte": 4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "team1": "$matches.Match.Team1",
+        "team2": "$matches.Match.Team2",
+        "score": "$matches.Match.Score",
+        "stadium": "$Stadium",
+        "host_city": "$city"
+      }
+    },
+    {
+      "$sort": {
+        "stadium": 1,
+        "team1": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "team1": "Costa Rica",
+      "team2": "Germany",
+      "score": "2-4",
+      "stadium": "Al Bayt Stadium",
+      "host_city": "Al Khor"
+    },
+    {
+      "team1": "France",
+      "team2": "Australia",
+      "score": "4-1",
+      "stadium": "Al Janoub Stadium",
+      "host_city": "Al Wakrah"
+    },
+    {
+      "team1": "Spain",
+      "team2": "Costa Rica",
+      "score": "7-0",
+      "stadium": "Al Thumama Stadium",
+      "host_city": "Doha"
+    },
+    {
+      "team1": "Croatia",
+      "team2": "Canada",
+      "score": "4-1",
+      "stadium": "Khalifa International Stadium",
+      "host_city": "Doha"
+    },
+    {
+      "team1": "England",
+      "team2": "Iran",
+      "score": "6-2",
+      "stadium": "Khalifa International Stadium",
+      "host_city": "Doha"
+    },
+    {
+      "team1": "Portugal",
+      "team2": "Switzerland",
+      "score": "6-1",
+      "stadium": "Lusail Stadium",
+      "host_city": "Lusail"
+    },
+    {
+      "team1": "Brazil",
+      "team2": "South Korea",
+      "score": "4-1",
+      "stadium": "Stadium 974",
+      "host_city": "Doha"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  { "$unwind": "$players" },
+  { "$group": { "_id": null,
+                "max_goals": { "$max": "$players.no_Goals" },
+                "scorers": { "$push": { "player": "$players.Name", "country": "$Cname",
+                                        "goals": "$players.no_Goals" } } } },
+  { "$unwind": "$scorers" },
+  { "$match": { "$expr": { "$eq": ["$scorers.goals", "$max_goals"] } } },
+  { "$project": { "_id": 0, "player": "$scorers.player", "country": "$scorers.country",
+                  "goals": "$scorers.goals" } },
+  { "$sort": { "player": 1 } }
+]

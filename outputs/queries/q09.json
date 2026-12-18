@@ -1,0 +1,64 @@
+{
+  "question": 9,
+  "text": "Retrieve the top scorers (players with the most goals), including their name and country.",
+  "collection": "countries",
+  "note": "Read as 'the players tied at the highest goal tally', which is one player (8 goals). A fixed LIMIT 10 would answer a different question - the ten highest scorers - and is reported separately in the results file.",
+  "row_count": 1,
+  "expected_rows": 1,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q9. Top scorers: every player tied at the highest goal tally.\n-- The sub-query avoids hard-coding a LIMIT, so a shared Golden Boot would return both players.\nSELECT player, country, goals\nFROM players\nWHERE goals = (SELECT MAX(goals) FROM players)\nORDER BY player;",
+  "mongo_pipeline": [
+    {
+      "$unwind": "$players"
+    },
+    {
+      "$group": {
+        "_id": null,
+        "max_goals": {
+          "$max": "$players.no_Goals"
+        },
+        "scorers": {
+          "$push": {
+            "player": "$players.Name",
+            "country": "$Cname",
+            "goals": "$players.no_Goals"
+          }
+        }
+      }
+    },
+    {
+      "$unwind": "$scorers"
+    },
+    {
+      "$match": {
+        "$expr": {
+          "$eq": [
+            "$scorers.goals",
+            "$max_goals"
+          ]
+        }
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "player": "$scorers.player",
+        "country": "$scorers.country",
+        "goals": "$scorers.goals"
+      }
+    },
+    {
+      "$sort": {
+        "player": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "player": "Kylian Mbappé",
+      "country": "France",
+      "goals": 8
+    }
+  ]
+}

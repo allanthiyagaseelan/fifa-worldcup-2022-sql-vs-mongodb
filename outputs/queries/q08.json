@@ -1,0 +1,59 @@
+{
+  "question": 8,
+  "text": "Retrieve the list of players who received at least one red card, including their name and country.",
+  "collection": "countries",
+  "note": "",
+  "row_count": 4,
+  "expected_rows": 4,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q8. Players sent off at least once.\nSELECT player, country, red_cards\nFROM players\nWHERE red_cards > 0\nORDER BY country, player;",
+  "mongo_pipeline": [
+    {
+      "$unwind": "$players"
+    },
+    {
+      "$match": {
+        "players.no_Red_cards": {
+          "$gt": 0
+        }
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "player": "$players.Name",
+        "country": "$Cname",
+        "red_cards": "$players.no_Red_cards"
+      }
+    },
+    {
+      "$sort": {
+        "country": 1,
+        "player": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "player": "Vincent Aboubakar",
+      "country": "Cameroon",
+      "red_cards": 1
+    },
+    {
+      "player": "Walid Cheddira",
+      "country": "Morocco",
+      "red_cards": 1
+    },
+    {
+      "player": "Denzel Dumfries",
+      "country": "Netherlands",
+      "red_cards": 1
+    },
+    {
+      "player": "Wayne Hennessey",
+      "country": "Wales",
+      "red_cards": 1
+    }
+  ]
+}

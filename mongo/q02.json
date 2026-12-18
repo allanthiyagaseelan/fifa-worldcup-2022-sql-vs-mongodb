@@ -1,0 +1,8 @@
+[
+  { "$unwind": "$winning_managers" },
+  { "$group": { "_id": { "manager": "$winning_managers.Manager", "country": "$Cname" },
+                "titles": { "$sum": 1 } } },
+  { "$match": { "titles": { "$gte": 2 } } },
+  { "$project": { "_id": 0, "manager": "$_id.manager", "country": "$_id.country", "titles": 1 } },
+  { "$sort": { "titles": -1, "manager": 1 } }
+]

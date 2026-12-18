@@ -1,0 +1,4 @@
+[
+  { "$project": { "_id": 0, "stadium": "$Stadium", "matches_hosted": { "$size": "$matches" } } },
+  { "$sort": { "matches_hosted": -1, "stadium": 1 } }
+]

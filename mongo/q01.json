@@ -1,0 +1,5 @@
+[
+  { "$match": { "win_history.0": { "$exists": true } } },
+  { "$project": { "_id": 0, "country": "$Cname" } },
+  { "$sort": { "country": 1 } }
+]

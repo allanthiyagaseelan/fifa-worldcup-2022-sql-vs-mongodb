@@ -1,0 +1,170 @@
+{
+  "question": 10,
+  "text": "List the countries ranked by total goals scored in the tournament (based on match results).",
+  "collection": "stadiums",
+  "note": "'Based on match results' means team goals from the scorelines. Summing the players' individual goal tallies instead gives a different total, because own goals count for the team but are not credited to any player of that team.",
+  "row_count": 32,
+  "expected_rows": 32,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q10. Countries ranked by goals scored, taken from the match results.\n-- Each match contributes two rows (one per side) before grouping.\nSELECT country, SUM(goals) AS total_goals\nFROM (\n    SELECT home_team AS country, home_goals AS goals FROM matches\n    UNION ALL\n    SELECT away_team AS country, away_goals AS goals FROM matches\n) per_team\nGROUP BY country\nORDER BY total_goals DESC, country;",
+  "mongo_pipeline": [
+    {
+      "$unwind": "$matches"
+    },
+    {
+      "$unwind": "$matches.Match.Teams"
+    },
+    {
+      "$group": {
+        "_id": "$matches.Match.Teams.Country",
+        "total_goals": {
+          "$sum": "$matches.Match.Teams.Goals"
+        }
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "country": "$_id",
+        "total_goals": 1
+      }
+    },
+    {
+      "$sort": {
+        "total_goals": -1,
+        "country": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "country": "France",
+      "total_goals": 16
+    },
+    {
+      "country": "Argentina",
+      "total_goals": 15
+    },
+    {
+      "country": "England",
+      "total_goals": 13
+    },
+    {
+      "country": "Portugal",
+      "total_goals": 12
+    },
+    {
+      "country": "Netherlands",
+      "total_goals": 10
+    },
+    {
+      "country": "Spain",
+      "total_goals": 9
+    },
+    {
+      "country": "Brazil",
+      "total_goals": 8
+    },
+    {
+      "country": "Croatia",
+      "total_goals": 8
+    },
+    {
+      "country": "Germany",
+      "total_goals": 6
+    },
+    {
+      "country": "Morocco",
+      "total_goals": 6
+    },
+    {
+      "country": "Ghana",
+      "total_goals": 5
+    },
+    {
+      "country": "Japan",
+      "total_goals": 5
+    },
+    {
+      "country": "Senegal",
+      "total_goals": 5
+    },
+    {
+      "country": "Serbia",
+      "total_goals": 5
+    },
+    {
+      "country": "South Korea",
+      "total_goals": 5
+    },
+    {
+      "country": "Switzerland",
+      "total_goals": 5
+    },
+    {
+      "country": "Australia",
+      "total_goals": 4
+    },
+    {
+      "country": "Cameroon",
+      "total_goals": 4
+    },
+    {
+      "country": "Ecuador",
+      "total_goals": 4
+    },
+    {
+      "country": "Iran",
+      "total_goals": 4
+    },
+    {
+      "country": "Costa Rica",
+      "total_goals": 3
+    },
+    {
+      "country": "Poland",
+      "total_goals": 3
+    },
+    {
+      "country": "Saudi Arabia",
+      "total_goals": 3
+    },
+    {
+      "country": "United States",
+      "total_goals": 3
+    },
+    {
+      "country": "Canada",
+      "total_goals": 2
+    },
+    {
+      "country": "Mexico",
+      "total_goals": 2
+    },
+    {
+      "country": "Uruguay",
+      "total_goals": 2
+    },
+    {
+      "country": "Belgium",
+      "total_goals": 1
+    },
+    {
+      "country": "Denmark",
+      "total_goals": 1
+    },
+    {
+      "country": "Qatar",
+      "total_goals": 1
+    },
+    {
+      "country": "Tunisia",
+      "total_goals": 1
+    },
+    {
+      "country": "Wales",
+      "total_goals": 1
+    }
+  ]
+}

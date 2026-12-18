@@ -1,0 +1,117 @@
+{
+  "question": 5,
+  "text": "Retrieve the list of matches that ended in a draw, showing Team1, Team2, and the score.",
+  "collection": "stadiums",
+  "note": "A match decided on penalties is a draw: the shoot-out score is not part of the result.",
+  "row_count": 15,
+  "expected_rows": 15,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q5. Matches that ended in a draw.\n-- home_goals / away_goals are the 90/120-minute goals; a penalty shoot-out does not change\n-- the match result, so knock-out ties decided on penalties are included here.\nSELECT home_team AS team1,\n       away_team AS team2,\n       score\nFROM matches\nWHERE home_goals = away_goals\nORDER BY team1, team2;",
+  "mongo_pipeline": [
+    {
+      "$unwind": "$matches"
+    },
+    {
+      "$match": {
+        "$expr": {
+          "$eq": [
+            "$matches.Match.Team1Score",
+            "$matches.Match.Team2Score"
+          ]
+        }
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "team1": "$matches.Match.Team1",
+        "team2": "$matches.Match.Team2",
+        "score": "$matches.Match.Score"
+      }
+    },
+    {
+      "$sort": {
+        "team1": 1,
+        "team2": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "team1": "Argentina",
+      "team2": "France",
+      "score": "3-3"
+    },
+    {
+      "team1": "Cameroon",
+      "team2": "Serbia",
+      "score": "3-3"
+    },
+    {
+      "team1": "Croatia",
+      "team2": "Belgium",
+      "score": "0-0"
+    },
+    {
+      "team1": "Croatia",
+      "team2": "Brazil",
+      "score": "1-1"
+    },
+    {
+      "team1": "Denmark",
+      "team2": "Tunisia",
+      "score": "0-0"
+    },
+    {
+      "team1": "England",
+      "team2": "United States",
+      "score": "0-0"
+    },
+    {
+      "team1": "Japan",
+      "team2": "Croatia",
+      "score": "1-1"
+    },
+    {
+      "team1": "Mexico",
+      "team2": "Poland",
+      "score": "0-0"
+    },
+    {
+      "team1": "Morocco",
+      "team2": "Croatia",
+      "score": "0-0"
+    },
+    {
+      "team1": "Morocco",
+      "team2": "Spain",
+      "score": "0-0"
+    },
+    {
+      "team1": "Netherlands",
+      "team2": "Argentina",
+      "score": "2-2"
+    },
+    {
+      "team1": "Netherlands",
+      "team2": "Ecuador",
+      "score": "1-1"
+    },
+    {
+      "team1": "Spain",
+      "team2": "Germany",
+      "score": "1-1"
+    },
+    {
+      "team1": "United States",
+      "team2": "Wales",
+      "score": "1-1"
+    },
+    {
+      "team1": "Uruguay",
+      "team2": "South Korea",
+      "score": "0-0"
+    }
+  ]
+}

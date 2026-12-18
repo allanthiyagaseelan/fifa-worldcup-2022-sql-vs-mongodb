@@ -1,0 +1,55 @@
+{
+  "question": 2,
+  "text": "Retrieve the list of managers and their countries where the same manager has won at least two World Cups.",
+  "collection": "countries",
+  "note": "",
+  "row_count": 1,
+  "expected_rows": 1,
+  "engines_agree": true,
+  "differences": [],
+  "sql": "-- Q2. Managers who have won at least two World Cups, with their country.\n-- Grouping by manager *and* country keeps a manager who won with two different countries\n-- as two separate rows, which is the honest reading of \"their countries\".\nSELECT manager_name AS manager,\n       winner_country AS country,\n       COUNT(*) AS titles\nFROM managers\nGROUP BY manager_name, winner_country\nHAVING COUNT(*) >= 2\nORDER BY titles DESC, manager;",
+  "mongo_pipeline": [
+    {
+      "$unwind": "$winning_managers"
+    },
+    {
+      "$group": {
+        "_id": {
+          "manager": "$winning_managers.Manager",
+          "country": "$Cname"
+        },
+        "titles": {
+          "$sum": 1
+        }
+      }
+    },
+    {
+      "$match": {
+        "titles": {
+          "$gte": 2
+        }
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "manager": "$_id.manager",
+        "country": "$_id.country",
+        "titles": 1
+      }
+    },
+    {
+      "$sort": {
+        "titles": -1,
+        "manager": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "manager": "Vittorio Pozzo",
+      "country": "Italy",
+      "titles": 2
+    }
+  ]
+}

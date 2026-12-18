@@ -1,0 +1,7 @@
+[
+  { "$unwind": "$matches" },
+  { "$match": { "$expr": { "$eq": ["$matches.Match.Team1Score", "$matches.Match.Team2Score"] } } },
+  { "$project": { "_id": 0, "team1": "$matches.Match.Team1", "team2": "$matches.Match.Team2",
+                  "score": "$matches.Match.Score" } },
+  { "$sort": { "team1": 1, "team2": 1 } }
+]

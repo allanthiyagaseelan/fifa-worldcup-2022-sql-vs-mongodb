@@ -1,0 +1,7 @@
+[
+  { "$unwind": "$players" },
+  { "$match": { "players.is_Captain": true } },
+  { "$project": { "_id": 0, "captain": "$players.Name", "country": "$Cname",
+                  "population": "$Population" } },
+  { "$sort": { "population": -1, "country": 1 } }
+]

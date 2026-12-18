@@ -1,0 +1,1394 @@
+[
+  {
+    "Stadium": "Lusail Stadium",
+    "city": "Lusail",
+    "matches": [
+      {
+        "Match": {
+          "Team1": "Argentina",
+          "Team2": "Saudi Arabia",
+          "Team1Score": 1,
+          "Team2Score": 2,
+          "Score": "1-2",
+          "Date": "2022-11-22",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Argentina",
+              "Goals": 1
+            },
+            {
+              "Country": "Saudi Arabia",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Brazil",
+          "Team2": "Serbia",
+          "Team1Score": 2,
+          "Team2Score": 0,
+          "Score": "2-0",
+          "Date": "2022-11-24",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Brazil",
+              "Goals": 2
+            },
+            {
+              "Country": "Serbia",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Argentina",
+          "Team2": "Mexico",
+          "Team1Score": 2,
+          "Team2Score": 0,
+          "Score": "2-0",
+          "Date": "2022-11-26",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Argentina",
+              "Goals": 2
+            },
+            {
+              "Country": "Mexico",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Portugal",
+          "Team2": "Uruguay",
+          "Team1Score": 2,
+          "Team2Score": 0,
+          "Score": "2-0",
+          "Date": "2022-11-28",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Portugal",
+              "Goals": 2
+            },
+            {
+              "Country": "Uruguay",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Saudi Arabia",
+          "Team2": "Mexico",
+          "Team1Score": 1,
+          "Team2Score": 2,
+          "Score": "1-2",
+          "Date": "2022-11-30",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Saudi Arabia",
+              "Goals": 1
+            },
+            {
+              "Country": "Mexico",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Cameroon",
+          "Team2": "Brazil",
+          "Team1Score": 1,
+          "Team2Score": 0,
+          "Score": "1-0",
+          "Date": "2022-12-02",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Cameroon",
+              "Goals": 1
+            },
+            {
+              "Country": "Brazil",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Portugal",
+          "Team2": "Switzerland",
+          "Team1Score": 6,
+          "Team2Score": 1,
+          "Score": "6-1",
+          "Date": "2022-12-06",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Portugal",
+              "Goals": 6
+            },
+            {
+              "Country": "Switzerland",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Netherlands",
+          "Team2": "Argentina",
+          "Team1Score": 2,
+          "Team2Score": 2,
+          "Score": "2-2",
+          "Date": "2022-12-09",
+          "Penalty_shootout": true,
+          "Teams": [
+            {
+              "Country": "Netherlands",
+              "Goals": 2
+            },
+            {
+              "Country": "Argentina",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Argentina",
+          "Team2": "Croatia",
+          "Team1Score": 3,
+          "Team2Score": 0,
+          "Score": "3-0",
+          "Date": "2022-12-13",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Argentina",
+              "Goals": 3
+            },
+            {
+              "Country": "Croatia",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Argentina",
+          "Team2": "France",
+          "Team1Score": 3,
+          "Team2Score": 3,
+          "Score": "3-3",
+          "Date": "2022-12-18",
+          "Penalty_shootout": true,
+          "Teams": [
+            {
+              "Country": "Argentina",
+              "Goals": 3
+            },
+            {
+              "Country": "France",
+              "Goals": 3
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Stadium": "Al Bayt Stadium",
+    "city": "Al Khor",
+    "matches": [
+      {
+        "Match": {
+          "Team1": "Qatar",
+          "Team2": "Ecuador",
+          "Team1Score": 0,
+          "Team2Score": 2,
+          "Score": "0-2",
+          "Date": "2022-11-20",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Qatar",
+              "Goals": 0
+            },
+            {
+              "Country": "Ecuador",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Morocco",
+          "Team2": "Croatia",
+          "Team1Score": 0,
+          "Team2Score": 0,
+          "Score": "0-0",
+          "Date": "2022-11-23",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Morocco",
+              "Goals": 0
+            },
+            {
+              "Country": "Croatia",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "England",
+          "Team2": "United States",
+          "Team1Score": 0,
+          "Team2Score": 0,
+          "Score": "0-0",
+          "Date": "2022-11-25",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "England",
+              "Goals": 0
+            },
+            {
+              "Country": "United States",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Spain",
+          "Team2": "Germany",
+          "Team1Score": 1,
+          "Team2Score": 1,
+          "Score": "1-1",
+          "Date": "2022-11-27",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Spain",
+              "Goals": 1
+            },
+            {
+              "Country": "Germany",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Netherlands",
+          "Team2": "Qatar",
+          "Team1Score": 2,
+          "Team2Score": 0,
+          "Score": "2-0",
+          "Date": "2022-11-29",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Netherlands",
+              "Goals": 2
+            },
+            {
+              "Country": "Qatar",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Costa Rica",
+          "Team2": "Germany",
+          "Team1Score": 2,
+          "Team2Score": 4,
+          "Score": "2-4",
+          "Date": "2022-12-01",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Costa Rica",
+              "Goals": 2
+            },
+            {
+              "Country": "Germany",
+              "Goals": 4
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "England",
+          "Team2": "Senegal",
+          "Team1Score": 3,
+          "Team2Score": 0,
+          "Score": "3-0",
+          "Date": "2022-12-04",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "England",
+              "Goals": 3
+            },
+            {
+              "Country": "Senegal",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "England",
+          "Team2": "France",
+          "Team1Score": 1,
+          "Team2Score": 2,
+          "Score": "1-2",
+          "Date": "2022-12-10",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "England",
+              "Goals": 1
+            },
+            {
+              "Country": "France",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "France",
+          "Team2": "Morocco",
+          "Team1Score": 2,
+          "Team2Score": 0,
+          "Score": "2-0",
+          "Date": "2022-12-14",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "France",
+              "Goals": 2
+            },
+            {
+              "Country": "Morocco",
+              "Goals": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Stadium": "Stadium 974",
+    "city": "Doha",
+    "matches": [
+      {
+        "Match": {
+          "Team1": "Mexico",
+          "Team2": "Poland",
+          "Team1Score": 0,
+          "Team2Score": 0,
+          "Score": "0-0",
+          "Date": "2022-11-22",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Mexico",
+              "Goals": 0
+            },
+            {
+              "Country": "Poland",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Portugal",
+          "Team2": "Ghana",
+          "Team1Score": 3,
+          "Team2Score": 2,
+          "Score": "3-2",
+          "Date": "2022-11-24",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Portugal",
+              "Goals": 3
+            },
+            {
+              "Country": "Ghana",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "France",
+          "Team2": "Denmark",
+          "Team1Score": 2,
+          "Team2Score": 1,
+          "Score": "2-1",
+          "Date": "2022-11-26",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "France",
+              "Goals": 2
+            },
+            {
+              "Country": "Denmark",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Brazil",
+          "Team2": "Switzerland",
+          "Team1Score": 1,
+          "Team2Score": 0,
+          "Score": "1-0",
+          "Date": "2022-11-28",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Brazil",
+              "Goals": 1
+            },
+            {
+              "Country": "Switzerland",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Poland",
+          "Team2": "Argentina",
+          "Team1Score": 0,
+          "Team2Score": 2,
+          "Score": "0-2",
+          "Date": "2022-11-30",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Poland",
+              "Goals": 0
+            },
+            {
+              "Country": "Argentina",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Serbia",
+          "Team2": "Switzerland",
+          "Team1Score": 2,
+          "Team2Score": 3,
+          "Score": "2-3",
+          "Date": "2022-12-02",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Serbia",
+              "Goals": 2
+            },
+            {
+              "Country": "Switzerland",
+              "Goals": 3
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Brazil",
+          "Team2": "South Korea",
+          "Team1Score": 4,
+          "Team2Score": 1,
+          "Score": "4-1",
+          "Date": "2022-12-05",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Brazil",
+              "Goals": 4
+            },
+            {
+              "Country": "South Korea",
+              "Goals": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Stadium": "Education City Stadium",
+    "city": "Al Rayyan",
+    "matches": [
+      {
+        "Match": {
+          "Team1": "Denmark",
+          "Team2": "Tunisia",
+          "Team1Score": 0,
+          "Team2Score": 0,
+          "Score": "0-0",
+          "Date": "2022-11-22",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Denmark",
+              "Goals": 0
+            },
+            {
+              "Country": "Tunisia",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Uruguay",
+          "Team2": "South Korea",
+          "Team1Score": 0,
+          "Team2Score": 0,
+          "Score": "0-0",
+          "Date": "2022-11-24",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Uruguay",
+              "Goals": 0
+            },
+            {
+              "Country": "South Korea",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Poland",
+          "Team2": "Saudi Arabia",
+          "Team1Score": 2,
+          "Team2Score": 0,
+          "Score": "2-0",
+          "Date": "2022-11-26",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Poland",
+              "Goals": 2
+            },
+            {
+              "Country": "Saudi Arabia",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "South Korea",
+          "Team2": "Ghana",
+          "Team1Score": 2,
+          "Team2Score": 3,
+          "Score": "2-3",
+          "Date": "2022-11-28",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "South Korea",
+              "Goals": 2
+            },
+            {
+              "Country": "Ghana",
+              "Goals": 3
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Tunisia",
+          "Team2": "France",
+          "Team1Score": 1,
+          "Team2Score": 0,
+          "Score": "1-0",
+          "Date": "2022-11-30",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Tunisia",
+              "Goals": 1
+            },
+            {
+              "Country": "France",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "South Korea",
+          "Team2": "Portugal",
+          "Team1Score": 2,
+          "Team2Score": 1,
+          "Score": "2-1",
+          "Date": "2022-12-02",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "South Korea",
+              "Goals": 2
+            },
+            {
+              "Country": "Portugal",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Morocco",
+          "Team2": "Spain",
+          "Team1Score": 0,
+          "Team2Score": 0,
+          "Score": "0-0",
+          "Date": "2022-12-06",
+          "Penalty_shootout": true,
+          "Teams": [
+            {
+              "Country": "Morocco",
+              "Goals": 0
+            },
+            {
+              "Country": "Spain",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Croatia",
+          "Team2": "Brazil",
+          "Team1Score": 1,
+          "Team2Score": 1,
+          "Score": "1-1",
+          "Date": "2022-12-09",
+          "Penalty_shootout": true,
+          "Teams": [
+            {
+              "Country": "Croatia",
+              "Goals": 1
+            },
+            {
+              "Country": "Brazil",
+              "Goals": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Stadium": "Al Thumama Stadium",
+    "city": "Doha",
+    "matches": [
+      {
+        "Match": {
+          "Team1": "Senegal",
+          "Team2": "Netherlands",
+          "Team1Score": 0,
+          "Team2Score": 2,
+          "Score": "0-2",
+          "Date": "2022-11-21",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Senegal",
+              "Goals": 0
+            },
+            {
+              "Country": "Netherlands",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Spain",
+          "Team2": "Costa Rica",
+          "Team1Score": 7,
+          "Team2Score": 0,
+          "Score": "7-0",
+          "Date": "2022-11-23",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Spain",
+              "Goals": 7
+            },
+            {
+              "Country": "Costa Rica",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Qatar",
+          "Team2": "Senegal",
+          "Team1Score": 1,
+          "Team2Score": 3,
+          "Score": "1-3",
+          "Date": "2022-11-25",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Qatar",
+              "Goals": 1
+            },
+            {
+              "Country": "Senegal",
+              "Goals": 3
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Belgium",
+          "Team2": "Morocco",
+          "Team1Score": 0,
+          "Team2Score": 2,
+          "Score": "0-2",
+          "Date": "2022-11-27",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Belgium",
+              "Goals": 0
+            },
+            {
+              "Country": "Morocco",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Iran",
+          "Team2": "United States",
+          "Team1Score": 0,
+          "Team2Score": 1,
+          "Score": "0-1",
+          "Date": "2022-11-29",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Iran",
+              "Goals": 0
+            },
+            {
+              "Country": "United States",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Canada",
+          "Team2": "Morocco",
+          "Team1Score": 1,
+          "Team2Score": 2,
+          "Score": "1-2",
+          "Date": "2022-12-01",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Canada",
+              "Goals": 1
+            },
+            {
+              "Country": "Morocco",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "France",
+          "Team2": "Poland",
+          "Team1Score": 3,
+          "Team2Score": 1,
+          "Score": "3-1",
+          "Date": "2022-12-04",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "France",
+              "Goals": 3
+            },
+            {
+              "Country": "Poland",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Morocco",
+          "Team2": "Portugal",
+          "Team1Score": 1,
+          "Team2Score": 0,
+          "Score": "1-0",
+          "Date": "2022-12-10",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Morocco",
+              "Goals": 1
+            },
+            {
+              "Country": "Portugal",
+              "Goals": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Stadium": "Ahmad Bin Ali Stadium",
+    "city": "Al Rayyan",
+    "matches": [
+      {
+        "Match": {
+          "Team1": "United States",
+          "Team2": "Wales",
+          "Team1Score": 1,
+          "Team2Score": 1,
+          "Score": "1-1",
+          "Date": "2022-11-21",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "United States",
+              "Goals": 1
+            },
+            {
+              "Country": "Wales",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Belgium",
+          "Team2": "Canada",
+          "Team1Score": 1,
+          "Team2Score": 0,
+          "Score": "1-0",
+          "Date": "2022-11-23",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Belgium",
+              "Goals": 1
+            },
+            {
+              "Country": "Canada",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Wales",
+          "Team2": "Iran",
+          "Team1Score": 0,
+          "Team2Score": 2,
+          "Score": "0-2",
+          "Date": "2022-11-25",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Wales",
+              "Goals": 0
+            },
+            {
+              "Country": "Iran",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Japan",
+          "Team2": "Costa Rica",
+          "Team1Score": 0,
+          "Team2Score": 1,
+          "Score": "0-1",
+          "Date": "2022-11-27",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Japan",
+              "Goals": 0
+            },
+            {
+              "Country": "Costa Rica",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Wales",
+          "Team2": "England",
+          "Team1Score": 0,
+          "Team2Score": 3,
+          "Score": "0-3",
+          "Date": "2022-11-29",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Wales",
+              "Goals": 0
+            },
+            {
+              "Country": "England",
+              "Goals": 3
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Croatia",
+          "Team2": "Belgium",
+          "Team1Score": 0,
+          "Team2Score": 0,
+          "Score": "0-0",
+          "Date": "2022-12-01",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Croatia",
+              "Goals": 0
+            },
+            {
+              "Country": "Belgium",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Argentina",
+          "Team2": "Australia",
+          "Team1Score": 2,
+          "Team2Score": 1,
+          "Score": "2-1",
+          "Date": "2022-12-03",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Argentina",
+              "Goals": 2
+            },
+            {
+              "Country": "Australia",
+              "Goals": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Stadium": "Khalifa International Stadium",
+    "city": "Doha",
+    "matches": [
+      {
+        "Match": {
+          "Team1": "England",
+          "Team2": "Iran",
+          "Team1Score": 6,
+          "Team2Score": 2,
+          "Score": "6-2",
+          "Date": "2022-11-21",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "England",
+              "Goals": 6
+            },
+            {
+              "Country": "Iran",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Germany",
+          "Team2": "Japan",
+          "Team1Score": 1,
+          "Team2Score": 2,
+          "Score": "1-2",
+          "Date": "2022-11-23",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Germany",
+              "Goals": 1
+            },
+            {
+              "Country": "Japan",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Netherlands",
+          "Team2": "Ecuador",
+          "Team1Score": 1,
+          "Team2Score": 1,
+          "Score": "1-1",
+          "Date": "2022-11-25",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Netherlands",
+              "Goals": 1
+            },
+            {
+              "Country": "Ecuador",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Croatia",
+          "Team2": "Canada",
+          "Team1Score": 4,
+          "Team2Score": 1,
+          "Score": "4-1",
+          "Date": "2022-11-27",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Croatia",
+              "Goals": 4
+            },
+            {
+              "Country": "Canada",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Ecuador",
+          "Team2": "Senegal",
+          "Team1Score": 1,
+          "Team2Score": 2,
+          "Score": "1-2",
+          "Date": "2022-11-29",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Ecuador",
+              "Goals": 1
+            },
+            {
+              "Country": "Senegal",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Japan",
+          "Team2": "Spain",
+          "Team1Score": 2,
+          "Team2Score": 1,
+          "Score": "2-1",
+          "Date": "2022-12-01",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Japan",
+              "Goals": 2
+            },
+            {
+              "Country": "Spain",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Netherlands",
+          "Team2": "United States",
+          "Team1Score": 3,
+          "Team2Score": 1,
+          "Score": "3-1",
+          "Date": "2022-12-03",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Netherlands",
+              "Goals": 3
+            },
+            {
+              "Country": "United States",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Croatia",
+          "Team2": "Morocco",
+          "Team1Score": 2,
+          "Team2Score": 1,
+          "Score": "2-1",
+          "Date": "2022-12-17",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Croatia",
+              "Goals": 2
+            },
+            {
+              "Country": "Morocco",
+              "Goals": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "Stadium": "Al Janoub Stadium",
+    "city": "Al Wakrah",
+    "matches": [
+      {
+        "Match": {
+          "Team1": "France",
+          "Team2": "Australia",
+          "Team1Score": 4,
+          "Team2Score": 1,
+          "Score": "4-1",
+          "Date": "2022-11-22",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "France",
+              "Goals": 4
+            },
+            {
+              "Country": "Australia",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Switzerland",
+          "Team2": "Cameroon",
+          "Team1Score": 1,
+          "Team2Score": 0,
+          "Score": "1-0",
+          "Date": "2022-11-24",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Switzerland",
+              "Goals": 1
+            },
+            {
+              "Country": "Cameroon",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Tunisia",
+          "Team2": "Australia",
+          "Team1Score": 0,
+          "Team2Score": 1,
+          "Score": "0-1",
+          "Date": "2022-11-26",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Tunisia",
+              "Goals": 0
+            },
+            {
+              "Country": "Australia",
+              "Goals": 1
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Cameroon",
+          "Team2": "Serbia",
+          "Team1Score": 3,
+          "Team2Score": 3,
+          "Score": "3-3",
+          "Date": "2022-11-28",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Cameroon",
+              "Goals": 3
+            },
+            {
+              "Country": "Serbia",
+              "Goals": 3
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Australia",
+          "Team2": "Denmark",
+          "Team1Score": 1,
+          "Team2Score": 0,
+          "Score": "1-0",
+          "Date": "2022-11-30",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Australia",
+              "Goals": 1
+            },
+            {
+              "Country": "Denmark",
+              "Goals": 0
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Ghana",
+          "Team2": "Uruguay",
+          "Team1Score": 0,
+          "Team2Score": 2,
+          "Score": "0-2",
+          "Date": "2022-12-02",
+          "Penalty_shootout": false,
+          "Teams": [
+            {
+              "Country": "Ghana",
+              "Goals": 0
+            },
+            {
+              "Country": "Uruguay",
+              "Goals": 2
+            }
+          ]
+        }
+      },
+      {
+        "Match": {
+          "Team1": "Japan",
+          "Team2": "Croatia",
+          "Team1Score": 1,
+          "Team2Score": 1,
+          "Score": "1-1",
+          "Date": "2022-12-05",
+          "Penalty_shootout": true,
+          "Teams": [
+            {
+              "Country": "Japan",
+              "Goals": 1
+            },
+            {
+              "Country": "Croatia",
+              "Goals": 1
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

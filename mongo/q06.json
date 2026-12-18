@@ -1,0 +1,8 @@
+[
+  { "$unwind": "$matches" },
+  { "$match": { "$or": [ { "matches.Match.Team1Score": { "$gte": 4 } },
+                         { "matches.Match.Team2Score": { "$gte": 4 } } ] } },
+  { "$project": { "_id": 0, "team1": "$matches.Match.Team1", "team2": "$matches.Match.Team2",
+                  "score": "$matches.Match.Score", "stadium": "$Stadium", "host_city": "$city" } },
+  { "$sort": { "stadium": 1, "team1": 1 } }
+]
